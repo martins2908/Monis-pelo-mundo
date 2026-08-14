@@ -1,0 +1,3 @@
+import type {Metadata} from "next";import "./globals.css";
+export const metadata:Metadata={title:"Monis Pelo Mundo — Viagens que começam com uma conversa",description:"Destinos, experiências e roteiros personalizados com atendimento direto e humano de Monique Ricci Venezian.",applicationName:"Monis Pelo Mundo",authors:[{name:"Monique Ricci Venezian"}],robots:{index:true,follow:true},openGraph:{title:"Monis Pelo Mundo",description:"Viagens que começam com uma conversa.",locale:"pt_BR",type:"website",images:["https://images.unsplash.com/photo-1605723517503-3cadb5818a0c?auto=format&fit=crop&w=1200&h=630&q=85"]}};
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="pt-BR"><body>{children}</body></html>}
